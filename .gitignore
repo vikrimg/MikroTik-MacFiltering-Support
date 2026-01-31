@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+
+# Build output (project-level)
+**/bin/
+**/obj/
+
+# NuGet
+packages/
+
+# Secrets
+**/AppSettings.dev.json
